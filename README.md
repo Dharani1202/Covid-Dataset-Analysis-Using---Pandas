@@ -6,7 +6,7 @@
 * This project performs data cleaning, exploration, and sorting to answer analytical questions about confirmed, death, and recovered cases.
 * The analysis helps identify regions most affected by the pandemic and provides a clear statistical summary of the dataset.
 
-🔗 View the Project
+🔗 <a href="https://github.com/Dharani1202/Covid-Dataset-Analysis-Using---Pandas/blob/main/Covid%20Project_2.ipynb"> View the Project </a>
 
 ---
 
@@ -124,7 +124,7 @@ Performed detailed analysis to answer the following key questions:
 
 ---
 
-🔗 [View the Project](https://github.com/Dharani1202/COVID-Data-Analysis)
+🔗 <a href="https://github.com/Dharani1202/Covid-Dataset-Analysis-Using---Pandas/blob/main/Covid%20Project_2.ipynb"> View the Project </a>
 
 ---
 
